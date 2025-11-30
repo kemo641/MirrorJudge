@@ -1,0 +1,23 @@
+# MirrorJudge Dependencies
+# Computer Vision & AI
+opencv-python==4.7.0.72
+deepface>=0.0.79
+tensorflow-cpu==2.10.1
+
+# GUI
+PyQt5>=5.15.9
+PyQt5-Qt5>=5.15.2
+tkinter  # Usually included with Python
+
+# Audio/TTS
+pyttsx3>=2.90
+gTTS>=2.3.2
+pygame>=2.5.0
+
+# Image Processing
+numpy==1.23.5
+Pillow>=10.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+protobuf==3.19.6
